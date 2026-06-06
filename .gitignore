@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pkl
+*.png
+student_data.csv
+split_data.pkl
+.env
